@@ -16,3 +16,11 @@ As a developer, I need a grid component that allows me to create responsive layo
 
 ## Requirements
 Grid is a wrapper for [MUI Grid](https://mui.com/material-ui/react-grid2/)
+
+The following are the properties to be exposed:
+
+children: string
+type = "default" | "error" | "icon"
+size = "large" | "medium" | "small"
+fullWidth = boolean
+required = boolean
