@@ -30,6 +30,7 @@ The following are the properties to be exposed:
 * buttonType: primary | secondary | outlined | tertiary | default (no border, no background)
 * fullWidth: boolean
 * disabled: boolean
+* icono: string;
 
 
 ```
