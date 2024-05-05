@@ -10,23 +10,22 @@ As a developer, I need a text field component offering customizable features lik
 
 ## Requirements
 
-Button is a wrapper for [MUI Button](https://mui.com/material-ui/react-button/)
+Text Field is a wrapper for [MUI TextField](https://mui.com/material-ui/react-text-field/)
 
 The following are the properties to be exposed:
 
 * children: string
-* type: primary | secondary | outlined | tertiary | default (no border, no background)
+* type: Default TextField | TextField with icon | Read-only TextField | TextField with Errors 
 * fullWidth: boolean
-* disabled: boolean
-
+* label: TextField
 
 ```
-<Button
+<TextField
+  size="small"
+  type="TextField with icon"
+  label="TextField"
+  required={true}
   fullWidth
-  disabled
-  type="primary"
-  icon="add"
 >
-  Button Text
-</Button>
-```
+  Email Text
+</TextField>```
