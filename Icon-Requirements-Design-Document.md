@@ -17,19 +17,14 @@ Icon is a wrapper for [MUI Icon](https://mui.com/material-ui/icons/)
 
 The following are the properties to be exposed:
 
-* children: string
-* type: primary | secondary | outlined | tertiary | default (no border, no background)
-* fullWidth: boolean
-* disabled: boolean
+* icon: ReactNode | string | Componente SVG
+* color: string
+* title: string
+* size: 'small' | 'medium' | 'large' | number
+* aria-label: string
+* aria-hidden: boolean
 
 
 ```
-<Button
-  fullWidth
-  disabled
-  type="primary"
-  icon="add"
->
-  Button Text
-</Button>
+
 ```
