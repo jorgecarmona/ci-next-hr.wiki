@@ -20,14 +20,16 @@ Password is a wrapper for [MUI TextField Password](https://mui.com/toolpad/studi
 The following are the properties to be exposed:
 
 * children: string
-* type="default" | "error" | "icon"
+* type = "default" | "error" | "icon"
+* size = "large" | "medium" | "small"
 * label="Password"
 * fullWidth = boolean
+* required = boolean
 
 ```
 <TextField
   size="small"
-  type="password"
+  type="default"
   label="Password"
   value={password}
   onChange={handlePassword}
