@@ -25,8 +25,8 @@ The following are the properties to be exposed:
 * label: string
 * fullWidth: boolean
 * required: boolean
-
-`    <Autocomplete
+```
+    <Autocomplete
       freeSolo
       options={opciones}
       renderInput={(params) => (
@@ -36,4 +36,5 @@ The following are the properties to be exposed:
           placeholder="TextField"
           required={true}
           fullWidth
-        />`
+        />
+```
