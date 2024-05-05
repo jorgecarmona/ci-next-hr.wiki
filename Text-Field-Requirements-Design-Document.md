@@ -5,8 +5,22 @@ As a developer, I need a text field component offering customizable features lik
 
 ## Design
 
-### Primary
+### Default TextField
 
+![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/textfield-default.svg)
+
+### TextField with icon
+
+![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/TextField%20with%20Icon.svg)
+
+### Read-only TextField
+
+![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/textfield-read-only.svg)
+
+
+### TextField with Errors 
+
+![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/texfield-with-error.svg)
 
 ## Requirements
 
