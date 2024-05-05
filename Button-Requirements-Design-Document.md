@@ -27,7 +27,7 @@ Button is a wrapper for [MUI Button](https://mui.com/material-ui/react-button/)
 The following are the properties to be exposed:
 
 * children: string
-* type: primary | secondary | outlined | tertiary | default (no border, no background)
+* buttonType: primary | secondary | outlined | tertiary | default (no border, no background)
 * fullWidth: boolean
 * disabled: boolean
 
@@ -36,7 +36,7 @@ The following are the properties to be exposed:
 <Button
   fullWidth
   disabled
-  type="primary"
+  buttonType="primary"
   icon="add"
 >
   Button Text
