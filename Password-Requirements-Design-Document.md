@@ -20,3 +20,17 @@ The following are the properties to be exposed:
 * onChange={handlePassword}
 * required={true}
 * fullWidth
+
+```
+<TextField
+  size="small"
+  type="password"
+  label="Password"
+  value={password}
+  onChange={handlePassword}
+  required={true}
+  fullWidth
+>
+  Password Text
+</TextField>
+```
