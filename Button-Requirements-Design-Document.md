@@ -2,7 +2,24 @@
 As a developer I need a button component that allows me to create buttons of multiple sizes, colors, background and borders with and without icons.
 
 ## Design
-[See images for Button here](https://www.figma.com/file/YTduTr1XHwfkTF67avDE4h/ZEEVER?type=design&node-id=1159-3&mode=design&t=FXNxwIErNGaWS14b-0)
+### Primary
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-with-icon.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-primary-with-icon.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-fullwidth.svg)
+
+### Secondary
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-secondary.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-secondary-with-icon.svg)
+
+### Outlined
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-outlined.svg)
+
+### Tertiary
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-tertiary.svg)
+
+### Default
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-default.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/default-selected-button.svg)
 
 ## Requirements
 Button is a wrapper for [MUI Button](https://mui.com/material-ui/react-button/)
