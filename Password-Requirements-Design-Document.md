@@ -3,7 +3,7 @@ As a developer I need a password component that allows me to create a password t
 ## Desing
 
 ## Requeriments
-Password is a wrapper for [MUI Button](https://mui.com/toolpad/studio/components/text-field/#password)
+Password is a wrapper for [MUI TextField Password](https://mui.com/toolpad/studio/components/text-field/#password)
 
 The following are the properties to be exposed:
 
