@@ -1,6 +1,6 @@
 
 ## Problem Statement
-As a developer, I need a grid component that allows me to create responsive layouts with flexible sizing, alignment, and spacing options. This grid component should enable me to easily organize and arrange elements within a web page or application interface, adapting seamlessly to different screen sizes and device types.
+As a developer, I need an AutoComplete component that enables me to create input fields with autocomplete functionality for various data sources and use cases. This AutoComplete component should allow me to easily integrate autocomplete features into my web applications, enhancing user experience and efficiency in data entry tasks.
 
 
 ## Design
@@ -15,3 +15,4 @@ As a developer, I need a grid component that allows me to create responsive layo
  
 
 ## Requirements
+AutoComplete is a wrapper for [MUI AutoComplete](https://mui.com/material-ui/react-autocomplete/)
