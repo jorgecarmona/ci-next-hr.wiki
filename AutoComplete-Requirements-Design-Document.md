@@ -16,3 +16,12 @@ As a developer, I need an AutoComplete component that enables me to create input
 
 ## Requirements
 AutoComplete is a wrapper for [MUI AutoComplete](https://mui.com/material-ui/react-autocomplete/)
+
+The following are the properties to be exposed:
+
+* children: string
+* type: default | error | icon 
+* size: large | medium | small
+* label: string
+* fullWidth: boolean
+* required: boolean
