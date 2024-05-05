@@ -32,6 +32,7 @@ The following are the properties to be exposed:
 * type: Default TextField | TextField with icon | Read-only TextField | TextField with Errors 
 * fullWidth: boolean
 * label: TextField
+* Required: boolean
 
 ```
 <TextField
