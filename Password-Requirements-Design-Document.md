@@ -9,5 +9,4 @@ The following are the properties to be exposed:
 
 children: string
 type: primary
-
 disabled: boolean
