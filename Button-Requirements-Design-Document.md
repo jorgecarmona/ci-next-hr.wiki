@@ -3,7 +3,6 @@ As a developer I need a button component that allows me to create buttons of mul
 
 ## Design
 ### Primary
-![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-with-icon.svg)
 ![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-primary-with-icon.svg)
 ![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Button/button-fullwidth.svg)
 
