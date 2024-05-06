@@ -1,14 +1,29 @@
+## Problem statement
 As a developer I need a card component that allows me to display content and actions on a single topic. The component should include several complementary utility components to handle various use cases.
 
-### the following are the properties to be exposed:
+Design
+### primary
+![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-1.svg)
 
-* raised: boolean //(a surface-level container for grouping related components)
-* children: React.node //(the wrapper for the Card content)
-* header?: string //(an optional wrapper for the Card header)
-* media?: string //(an optional container for displaying background images and gradient layers behind the Card Content)
+### secondary
+![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-2.svg)
 
-<Card
- raised
->
+### tertiary
+![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-3.svg)
+
+### default
+![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-4.svg)
+
+# Requirements
+
+card is a wrapper for the MUI Card 
+
+The following are the properties to be exposed:
+
+* children: React.ReactNode
+
+```
+<Card>
   {children}
 <Card/>
+```
