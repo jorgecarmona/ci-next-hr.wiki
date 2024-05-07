@@ -6,11 +6,9 @@ As a developer, the use of avatars can enhance the user experience, personalize 
 ![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Avatar/letter-avatar.svg)
 
 ### Image Avatar
-![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Avatar/avatar-father.svg)
-
-![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Avatar/avatar-friends.svg)
-
-![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Avatar/avatar-family.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/pages/landing-page/friends.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/pages/login/family.svg)
+![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/pages/login/father.svg)
 
 
 ## Requirements
