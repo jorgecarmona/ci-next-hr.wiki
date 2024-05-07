@@ -2,16 +2,16 @@
 As a developer I need a card component that allows me to display content and actions on a single topic. The component should include several complementary utility components to handle various use cases.
 
 Design
-### primary
+### default
 ![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-1.svg)
 
-### secondary
+### outlined
 ![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-2.svg)
 
-### tertiary
+### dark
 ![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-3.svg)
 
-### default
+### light
 ![](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/Card/card-4.svg)
 
 # Requirements
