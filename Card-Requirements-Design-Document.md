@@ -1,4 +1,4 @@
-## Problem statement
+## Problem Statement
 As a developer I need a card component that allows me to display content and actions on a single topic. The component should include several complementary utility components to handle various use cases.
 
 Design
@@ -16,14 +16,21 @@ Design
 
 # Requirements
 
-card is a wrapper for the MUI Card 
+Card is a wrapper for the [MUI Card](https://mui.com/material-ui/react-card/) 
 
 The following are the properties to be exposed:
+* variant: "default" | "outlined" | "dark" | "light" 
+* header: React.ReactNode
+* body: React.ReactNode
+* footer: React.ReactNode
 
-* children: React.ReactNode
 
 ```
-<Card>
-  {children}
+<Card
+  variant="default"
+>
+  <header/>
+  <body/>
+  <footer/>
 <Card/>
 ```
