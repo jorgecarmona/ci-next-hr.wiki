@@ -8,10 +8,10 @@ Breadcrumb is a wrapper for [MUI Breadcrumb](https://mui.com/material-ui/react-b
 
 The following are the properties to be exposed:
 
-* children: string
-* type: default
+* separator: string | JSX.Element;
+* ariaLabel: string;
+* breadcrumbs: JSX.Element[];
 * fullWidth: boolean
-* separator: true
 
 ```
 <Breadcrumbs separator={<NavigateNextIcon fontSize="small" />}, fullWidth='true' >
