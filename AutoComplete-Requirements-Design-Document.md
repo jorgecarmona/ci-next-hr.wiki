@@ -25,3 +25,13 @@ The following are the properties to be exposed:
 * label: string
 * fullWidth: boolean
 * required: boolean
+
+```
+<Autocomplete
+      disablePortal
+      id="combo-box-demo"
+      options={top100Films}
+      sx={{ width: 300 }}
+      renderInput={(params) => <TextField {...params} label="Movie" />}
+/>
+```
