@@ -20,17 +20,17 @@ Card is a wrapper for the [MUI Card](https://mui.com/material-ui/react-card/)
 
 The following are the properties to be exposed:
 * variant: "default" | "outlined" | "dark" | "light" 
-* header: React.ReactNode
-* body: React.ReactNode
-* footer: React.ReactNode
+* header: string;
+* children: React.ReactNode;
+* footer: React.ReactNode;
 
 
 ```
 <Card
   variant="default"
+  header='Card title'
 >
-  <header/>
-  <body/>
-  <footer/>
-<Card/>
+  <cardContent />
+  <cardFooter />
+</Card>
 ```
