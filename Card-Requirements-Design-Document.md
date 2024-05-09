@@ -19,29 +19,18 @@ Design
 Card is a wrapper for the [MUI Card](https://mui.com/material-ui/react-card/) 
 
 The following are the properties to be exposed:
- variant?: "default" | "outlined" | "dark" | "light";
-  header?: {
-    avatar: React.ReactNode;
-    action: React.ReactNode;
-    title: string;
-    subheader: string;
-  };
-  children: React.ReactNode;
+  bgColor?: "";
+  header?: React.ReactNode | string;
+  content: React.ReactNode;
   footer?: React.ReactNode;
 
 
 ```
 <Card
   variant="default"
-  header={{
-          avatar: <Avatar>C</Avatar>,
-          action: <IconButton> + </IconButton>,
-          title: "Card Header",
-          subheader: "Card Subheader",
-        }}
->
-  <cardContent> children </cardContent>
-  <cardFooter> Card footer</cardFooter>
+  header={}
+  content={}
+  footer={}
 </Card>
 ```
 
