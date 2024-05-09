@@ -36,4 +36,6 @@ The following are the properties to be exposed:
 ```
 
 ## Comments
-* En el header, solo vas a permitir que se envie un string como titulo?
+* En el header, solo vas a permitir que se envie un string como titulo? Lo cual quiere decir que los cards no soportan un header mas complejo?
+* CardContent y CardFooter no veo que reciban children
+* En el ejemplo del uso difiere de los properties que especificaste arriba
