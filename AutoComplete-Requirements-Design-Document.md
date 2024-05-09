@@ -19,11 +19,13 @@ AutoComplete is a wrapper for [MUI AutoComplete](https://mui.com/material-ui/rea
 
 The following are the properties to be exposed:
 
+* value: string
 * id: string
 * options: string
-* value: value 
+* triggerLabel: string
 * label: string
-* variant: standard
+* helperText: string
+* required
 
 ```
 <Autocomplete
