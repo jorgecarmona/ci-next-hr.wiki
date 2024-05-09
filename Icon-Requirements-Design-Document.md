@@ -28,21 +28,22 @@ As a developer, I need the MUI icon component to be able to integrate icons into
 Icon is a wrapper for [MUI Icon](https://mui.com/material-ui/icons/)
 
 The following are the properties to be exposed:
-
-
-
-* children: string
-* aria-label: string
-* aria-hidden: boolean
+* name: string;
+* hasNotifications: boolean;
+* color: string;
+* shape: circle | square
 
 
 ```
-<IconButton
-      className="custom-icon"
-      aria-label="Me gusta"
-      aria-hidden={false}
-    >
-      <FavoriteIcon />
-    </IconButton>
+// Help icon
+<Icon name="help" />
+
+// Bell icon
+<Icon name="notification" hasNotifications/>
+
+// Delete icon
+<Icon name="delete" color="#FF0000" shape={circle | square} />
+
+<Icon name="business" color="blue" shape="circle" />
 
 ```
