@@ -19,7 +19,7 @@ AutoComplete is a wrapper for [MUI AutoComplete](https://mui.com/material-ui/rea
 
 The following are the properties to be exposed:
 
-* children: string
+
 * type: default | error | icon 
 * size: large | medium | small
 * label: string
