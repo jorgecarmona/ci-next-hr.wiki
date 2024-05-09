@@ -16,12 +16,13 @@ Avatar is a wrapper for [MUI Avatar](https://mui.com/material-ui/react-avatar/)
 
 The following are the properties to be exposed:
 
-* children: string
-* alt: Alternative description for the avatar image.
-* src: Avatar image URL.
-* backgroundColor: Defines the background color of the avatar.
+* children: React.ReactNode;
+* alt: string;
+* src: string;
+* type: profile | undefined
 
 
 ```
+<Avatar>MR</Avatar>
 <Avatar alt="Remy Sharp" src="/static/images/avatar/1.jpg" />
 ```
