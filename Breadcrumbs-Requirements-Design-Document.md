@@ -8,13 +8,20 @@ Breadcrumb is a wrapper for [MUI Breadcrumb](https://mui.com/material-ui/react-b
 
 The following are the properties to be exposed:
 
+type NavigationItems = {
+ label: string;
+ path: string;
+}
+
 * separator: string | JSX.Element;
-* ariaLabel: string;
-* breadcrumbs: JSX.Element[];
-* fullWidth: boolean
+* items: NavigationItems[]
 
 ```
-<Breadcrumbs separator={<NavigateNextIcon fontSize="small" />}, fullWidth='true' >
-     {breadcrumbs}
-</ Breadcrumbs>
+<Breadcrumbs separator=">" items=[{
+ label: 'Home',
+ path: '/'
+}, {
+ label: 'Employers',
+ path: '/employers'
+}] />
 ```
