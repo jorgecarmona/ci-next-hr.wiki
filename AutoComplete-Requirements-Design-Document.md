@@ -26,15 +26,35 @@ The following are the properties to be exposed:
 * variant: standard
 
 ```
-      <Autocomplete
-        value={value}
-        id="controllable-states-demo"
-        options={options}
-        sx={{ width: 300 }}
-        renderInput={(params) => <TextField {...params} label="Controllable" variant: "standard" />}
-      />
+<Autocomplete
+ value="English"
+ id="my-id"
+ options={[{label: 'English', value: 'english'}]}
+ triggerLabel="Select"
+/>
+```
+
+```
+<Autocomplete
+ label="Rule"
+ required
+ value="City of Residence"
+ id="my-id"
+ options={[{label: 'City of Residence', value: 'cityOfResidence'}]}
+ helperText="This is a hint to help user."
+/>
+```
+
+```
+<Autocomplete
+ error
+ label="Rule"
+ required
+ value=""
+ id="my-id"
+ options={[{label: 'City of Residence', value: 'cityOfResidence'}]}
+ helperText="This is required."
+/>
 ```
 
 ## Comments
-* No veo children en la interfaz de tu componente, donde usa children?
-* Las propiedades que se especifican en `properties to be exposed` no estan siendo usadas en el ejemplo. Por ejemplo: tienes options y renderInput en el ejemplo, pero arriba tienes properties como children, type, size, label, fullWidth, required que no se usan.
