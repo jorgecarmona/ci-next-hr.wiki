@@ -11,6 +11,18 @@ As a developer, I need the MUI icon component to be able to integrate icons into
 ### Icon with badge
 ![](https://github.com/jorgecarmona/ci-next-hr/raw/develop/ux-assets/atoms/Icon/icon-with-badge.svg)
 
+### Icon Briefcase
+![](https://github.com/jorgecarmona/ci-next-hr/raw/icons/ux-assets/atoms/Icon/icon-briefcase.svg)
+
+### Icon Document
+![](https://github.com/jorgecarmona/ci-next-hr/raw/icons/ux-assets/atoms/Icon/icon-document.svg)
+
+### Icon Help
+![](https://github.com/jorgecarmona/ci-next-hr/raw/icons/ux-assets/atoms/Icon/icon-help.svg)
+
+### Icon Reading
+![](https://github.com/jorgecarmona/ci-next-hr/raw/icons/ux-assets/atoms/Icon/icon-reading.svg)
+
 
 ## Requirements
 Icon is a wrapper for [MUI Icon](https://mui.com/material-ui/icons/)
