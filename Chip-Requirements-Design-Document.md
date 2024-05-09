@@ -22,13 +22,12 @@ Chip is a Wrapper component for  [MUI Chip](https://mui.com/material-ui/react-ch
 
 ### Properties
 * children: String (The text displayed on the chip)
-* chipType: |primary|, |secondary|, |outlined|, |tertiary|, |default|( Specifies the type of chip)
-* removable: Boolean( value indicating whether the chip is removable)
+* Type: |primary|, |secondary|, |outlined|, |tertiary|, |default|( Specifies the type of chip)
+* onDelete: function( () => {} function callback to be called when chip is removed.)
 ```
 <Chip
-  removable
-  chipType="primary"
- 
+  onDelete={() => {}}
+  type="primary"
 >
   Chip Text
 </Chip>
