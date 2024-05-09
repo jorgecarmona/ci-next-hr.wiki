@@ -19,18 +19,20 @@ AutoComplete is a wrapper for [MUI AutoComplete](https://mui.com/material-ui/rea
 
 The following are the properties to be exposed:
 
-
-* type: default | error | icon 
-* size: large | medium | small
+* id: string
+* options: string
+* value: value 
 * label: string
-* fullWidth: boolean
-* required: boolean
+* variant: standard
 
 ```
-<Autocomplete
-      options={top100Films}
-      renderInput={(params) => <TextField {...params} label="Movie" />}
-/>
+      <Autocomplete
+        value={value}
+        id="controllable-states-demo"
+        options={options}
+        sx={{ width: 300 }}
+        renderInput={(params) => <TextField {...params} label="Controllable" variant: "standard" />}
+      />
 ```
 
 ## Comments
