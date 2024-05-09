@@ -32,3 +32,7 @@ The following are the properties to be exposed:
       renderInput={(params) => <TextField {...params} label="Movie" />}
 />
 ```
+
+## Comments
+* No veo children en la interfaz de tu componente, donde usa children?
+* Las propiedades que se especifican en `properties to be exposed` no estan siendo usadas en el ejemplo. Por ejemplo: tienes options y renderInput en el ejemplo, pero arriba tienes properties como children, type, size, label, fullWidth, required que no se usan.
