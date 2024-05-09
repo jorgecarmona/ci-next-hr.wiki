@@ -35,3 +35,11 @@ Chip is a Wrapper component for  [MUI Chip](https://mui.com/material-ui/react-ch
 
 ```
 
+## Comments
+Bueno comienzo!
+Sugiero estos cambios:
+* removeable: Esto deberia ser onDelete y es una funcion no un boolean porque quieres que el que lo use pueda hacer una accion una vez que se borre el chip, como recalcular algo, o cambiar el UI, etc.
+
+`onDelete`: () => {} function callback to be called when chip is removed.
+
+* Cambia chipType por solo type que aqui si es valido, y los types usa los nombres que se ven en los chips. pending, open, approved, etc
