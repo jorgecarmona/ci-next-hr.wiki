@@ -29,14 +29,20 @@ Icon is a wrapper for [MUI Icon](https://mui.com/material-ui/icons/)
 
 The following are the properties to be exposed:
 
-* icon: ReactNode | string | Componente SVG
-* color: string
-* title: string
-* size: 'small' | 'medium' | 'large' | number
+
+
+* children: string
 * aria-label: string
 * aria-hidden: boolean
 
 
 ```
+<IconButton
+      className="custom-icon"
+      aria-label="Me gusta"
+      aria-hidden={false}
+    >
+      <FavoriteIcon />
+    </IconButton>
 
 ```
