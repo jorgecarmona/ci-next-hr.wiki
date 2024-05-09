@@ -19,19 +19,21 @@ Design
 Card is a wrapper for the [MUI Card](https://mui.com/material-ui/react-card/) 
 
 The following are the properties to be exposed:
-  bgColor?: "";
-  header?: React.ReactNode | string;
-  content: React.ReactNode;
-  footer?: React.ReactNode;
+* bgColor?: string;
+* borderColor: string;
+* header?: React.ReactNode | string;
+* content: React.ReactNode;
+* footer?: React.ReactNode;
 
 
 ```
 <Card
-  variant="default"
+  bgColor= "#FCFCFD"
+  borderColor= "#D4DFEF"
   header={}
   content={}
   footer={}
-</Card>
+/>
 ```
 
 ## Comments
