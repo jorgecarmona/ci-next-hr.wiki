@@ -34,3 +34,6 @@ The following are the properties to be exposed:
   <cardFooter />
 </Card>
 ```
+
+## Comments
+* En el header, solo vas a permitir que se envie un string como titulo?
