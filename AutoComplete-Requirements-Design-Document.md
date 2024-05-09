@@ -21,11 +21,12 @@ The following are the properties to be exposed:
 
 * value: string
 * id: string
-* options: string
+* options: []
 * triggerLabel: string
 * label: string
 * helperText: string
-* required
+* required: boolean
+* error: boolean
 
 ```
 <Autocomplete
