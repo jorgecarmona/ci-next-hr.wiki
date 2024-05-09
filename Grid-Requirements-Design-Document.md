@@ -19,8 +19,27 @@ Grid is a wrapper for [MUI Grid](https://mui.com/material-ui/react-grid2/)
 
 The following are the properties to be exposed:
 
-* children: string
-* type = "default" | "error" | "icon"
-* size = "large" | "medium" | "small"
-* fullWidth = boolean
-* required = boolean
+* container: boolean;
+* xs?: number | string;
+* item: boolean;
+
+```
+<Grid container xs={12}>
+ <Grid item xs={8} />
+ <Grid item xs={4} />
+</Grid>
+
+<Grid container xs={12}>
+ <Grid item />
+ <Grid item xs={6} />
+ <Grid item />
+</Grid>
+
+<Grid container xs={12}>
+ <Grid item xs="auto" />
+ <Grid item xs={6} />
+ <Grid item />
+</Grid>
+
+
+```
