@@ -44,3 +44,7 @@ The following are the properties to be exposed:
 >
   Email Text
 </TextField>```
+
+## Comments
+* En el ejemplo, usas label mas children, cual se mostraria en el UI? Textfield or Email Text?
+* Falta tambien el error y el texto que se muestra como ayuda o como error
