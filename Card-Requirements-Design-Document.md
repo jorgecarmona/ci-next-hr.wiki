@@ -34,8 +34,8 @@ The following are the properties to be exposed:
 <Card
   variant="default"
   header={{
-          avatar: <Avatar aria-label="card">C</Avatar>,
-          action: <IconButton aria-label="settings">+</IconButton>,
+          avatar: <Avatar>C</Avatar>,
+          action: <IconButton> + </IconButton>,
           title: "Card Header",
           subheader: "Card Subheader",
         }}
