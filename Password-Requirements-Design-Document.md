@@ -28,14 +28,23 @@ The following are the properties to be exposed:
 
 ```
 <TextField
-  size="small"
-  type="default"
-  label="Password"
-  value={password}
-  onChange={handlePassword}
-  required={true}
-  fullWidth
->
-  Password Text
-</TextField>
+ label="Password"
+ value="Massachusetts Paid Family & Medical Leave"
+ helperText="Some help text"
+/>
+
+<TextField
+ label="Password"
+ value=""
+ placeholder="Enter your email here"
+ icon="mail"
+/>
+
+<TextField
+ error
+ label="Name"
+ required
+ value="Massachusetts Paid Family & Medical Leave"
+ helperText="This field is required"
+/>
 ```
