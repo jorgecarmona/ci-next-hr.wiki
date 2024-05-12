@@ -35,16 +35,14 @@ The following are the properties to be exposed:
 
 <TextField
  label="Password"
- icon=
+ icon= "asterisk"
  value="password"
  helperText="This is a hint text to help user"
 />
 
 <TextField
- error
- label="Name"
- required
- value="Massachusetts Paid Family & Medical Leave"
- helperText="This field is required"
+ label="Password"
+ value="password"
+ icon= "view"
 />
 ```
