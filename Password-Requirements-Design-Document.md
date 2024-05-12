@@ -29,15 +29,15 @@ The following are the properties to be exposed:
 ```
 <TextField
  label="Password"
- value="Massachusetts Paid Family & Medical Leave"
- helperText="Some help text"
+ value="password"
+ helperText="This is a hint text to help user"
 />
 
 <TextField
  label="Password"
- value=""
- placeholder="Enter your email here"
- icon="mail"
+ icon=
+ value="password"
+ helperText="This is a hint text to help user"
 />
 
 <TextField
