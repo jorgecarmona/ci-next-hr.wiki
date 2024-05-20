@@ -20,9 +20,11 @@ The following are the properties to be exposed:
 * alt: string;
 * src: string;
 * type: profile | undefined
+* with: number;
+* height: number;
 
 
 ```
-<Avatar>MR</Avatar>
-<Avatar alt="Remy Sharp" src="/static/images/avatar/1.jpg" />
+<Avatar type="profile">MR</Avatar>
+<Avatar alt="Remy Sharp" src="/static/images/avatar/1.jpg" width="100" height="100" />
 ```
