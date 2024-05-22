@@ -10,8 +10,8 @@
 
 The following are the properties to be exposed:
 
-* children: React.ReactNode;
 * buttonState: 'selected' | 'default';
+* children: React.ReactNode;
 
 ```
 <ToolbarButton
