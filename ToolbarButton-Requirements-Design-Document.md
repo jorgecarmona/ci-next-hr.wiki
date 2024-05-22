@@ -15,10 +15,12 @@ The following are the properties to be exposed:
 
 * buttonState: 'selected' | 'default';
 * children: React.ReactNode;
+* icon: string;
 
 ```
 <ToolbarButton
   buttonState= 'default'
+  icon= 'add'
 >
   <Button />
 </ToolbarButton>
