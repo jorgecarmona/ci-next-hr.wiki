@@ -13,13 +13,13 @@ As a developer I need a toolbarButton component that allows me to create buttons
 
 The following are the properties to be exposed:
 
-* buttonState: boolean;
+* selected: boolean;
 * children: React.ReactNode;
 * icon: string;
 
 ```
 <ToolbarButton
-  buttonState
+  selected
   icon= 'add'
 >
   button text
