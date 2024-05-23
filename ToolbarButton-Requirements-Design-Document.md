@@ -22,6 +22,6 @@ The following are the properties to be exposed:
   buttonState
   icon= 'add'
 >
-  <Button />
+  button text
 </ToolbarButton>
 ```
