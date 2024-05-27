@@ -17,8 +17,6 @@ As a developer, I need a navigation component that offers customizable features 
 
 ## Requirements
 
-Text Field is a wrapper for [MUI TextField](https://mui.com/material-ui/react-text-field/)
-
 The following are the properties to be exposed:
 
 * title: string;
