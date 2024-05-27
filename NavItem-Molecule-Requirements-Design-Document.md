@@ -22,26 +22,37 @@ The following are the properties to be exposed:
 * icon: string;
 * buttonName: string;
 * selected: boolean;
+* onClick: (value: string) => void;
 
 ```
 <Card>
-  <Button icon= "TrendingUp" buttonName= "REPORTS">
-  </Button>
+  <Button 
+    icon= "TrendingUp" 
+    buttonName= "REPORTS"
+    onClick: (value: string) => void;
+  />
 </Card>
 
 <Card>
-  <Button icon= "Person2" buttonName= "ACCOUNT">
-  </Button>
+  <Button 
+    icon= "Person2" 
+    buttonName= "ACCOUNT"
+    onClick: (value: string) => void;
+  />
 </Card>
 
 <Card>
-  <Button icon= "Settings" buttonName= "ADMIN" Selected>
-  </Button>
+  <Button 
+    icon= "Settings" 
+    buttonName= "ADMIN" 
+    Selected
+    onClick: (value: string) => void;
+  />
 </Card>
 ```
 
 ## Comments
 * What do you think about using "buttonName" instead of "title"?
 * Instead of buttonName, or in addition to it, I think it would be good to receive a children which is the text itself that the button would carry, what do you think?
-* You're also using the props as children, they should be inside the Button component
+* You're also using the props as children, they should be inside the component <Button >
 * I would also suggest including the onClick property to add functionality: `onClick?: () => void`
