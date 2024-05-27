@@ -27,14 +27,14 @@ The following are the properties to be exposed:
 <Card>
   <Button>
     icon= "TrendingUp"
-    buttonName= "Reports"
+    buttonName= "REPORTS"
   </Button>
 </Card>
 
 <Card>
   <Button>
     icon= "Person2"
-    buttonName= "Account"
+    buttonName= "ACCOUNT"
   </Button>
 </Card>
 
