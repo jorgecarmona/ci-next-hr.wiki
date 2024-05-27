@@ -14,6 +14,7 @@ The following are the properties to be exposed:
 * color: string;
 * title: string;
 * subtitle?: string;
+* onClick: (value: string) => void;
 
 ```
 <BigNavButton
@@ -21,6 +22,7 @@ The following are the properties to be exposed:
   color= 'blue'
   title = 'Submit'
   subtitle = 'New Request'
+  onClick = {handleClick}
 />
 
 ```
