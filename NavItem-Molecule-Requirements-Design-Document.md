@@ -20,28 +20,28 @@ As a developer, I need a navigation component that offers customizable features 
 The following are the properties to be exposed:
 
 * icon: string;
-* title: string;
+* buttonName: string;
 * selected: boolean;
 
 ```
 <Card>
   <Button>
     icon= "TrendingUp"
-    title= "Reports"
+    buttonName= "Reports"
   </Button>
 </Card>
 
 <Card>
   <Button>
     icon= "Person2"
-    title= "Account"
+    buttonName= "Account"
   </Button>
 </Card>
 
 <Card>
   <Button>
     icon= "Settings"
-    title= "ADMIN"
+    buttonName= "ADMIN"
     Selected
   </Button>
 </Card>
