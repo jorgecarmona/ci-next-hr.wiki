@@ -1,26 +1,19 @@
 
 ## Problem Statement
 
-As a developer, I need a text field component offering customizable features like size, color, placeholder text, borders, and optional icons to seamlessly integrate text input fields into various application designs.
+As a developer, I need a navigation component that offers customizable features such as icon, title and optional bottom border to seamlessly integrate buttons into various application layouts.
+
 
 ## Design
 
-### Default TextField
+### Default 
 
-![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/textfield-default.svg)
+![image](https://github.com/jorgecarmona/ci-next-hr/assets/137831678/67dd2b2d-3efb-45be-823a-0b520980dddc)
 
-### TextField with icon
+### Selected State
 
-![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/TextField%20with%20Icon.svg)
+![image](https://github.com/jorgecarmona/ci-next-hr/assets/137831678/80dfae73-4eda-4f91-a3cc-a07b4d473419)
 
-### Read-only TextField
-
-![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/textfield-read-only.svg)
-
-
-### TextField with Errors 
-
-![image](https://raw.githubusercontent.com/jorgecarmona/ci-next-hr/develop/ux-assets/atoms/TextField/texfield-with-error.svg)
 
 ## Requirements
 
@@ -28,39 +21,30 @@ Text Field is a wrapper for [MUI TextField](https://mui.com/material-ui/react-te
 
 The following are the properties to be exposed:
 
-* label: string;
-* required: boolean;
-* placeholder: string;
+* title: string;
 * icon: string;
-* error: boolean;
-* helperText: string;
-* value: string;
+* selected: boolean;
 
 ```
-<TextField
- label="Name"
- value="Massachusetts Paid Family & Medical Leave"
- helperText="Some help text"
-/>
+<Card>
+<Button>
+icon= "TrendingUp"
+title= "Reports"
+</Button>
+</Card>
 
-<TextField
- label="Email"
- value=""
- placeholder="Enter your email here"
- icon="mail"
-/>
+<Card>
+<Button>
+icon= "Person2"
+title= "Account"
+</Button>
+</Card>
 
-<TextField
- label="Code"
- value="PF-ML"
- readonly
-/>
-
-<TextField
- error
- label="Name"
- required
- value="Massachusetts Paid Family & Medical Leave"
- helperText="This field is required"
-/>
+<Card>
+<Button>
+icon= "Settings"
+title= "ADMIN"
+Selected
+</Button>
+</Card>
 ```
