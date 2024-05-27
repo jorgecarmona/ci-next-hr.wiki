@@ -25,24 +25,24 @@ The following are the properties to be exposed:
 
 ```
 <Card>
-<Button>
-icon= "TrendingUp"
-title= "Reports"
-</Button>
+  <Button>
+    icon= "TrendingUp"
+    title= "Reports"
+  </Button>
 </Card>
 
 <Card>
-<Button>
-icon= "Person2"
-title= "Account"
-</Button>
+  <Button>
+    icon= "Person2"
+    title= "Account"
+  </Button>
 </Card>
 
 <Card>
-<Button>
-icon= "Settings"
-title= "ADMIN"
-Selected
-</Button>
+  <Button>
+    icon= "Settings"
+    title= "ADMIN"
+    Selected
+  </Button>
 </Card>
 ```
