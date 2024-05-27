@@ -50,4 +50,4 @@ The following are the properties to be exposed:
 ## Comments
 * What do you think about using "buttonName" instead of "title"?
 * Instead of buttonName, or in addition to it, I think it would be good to receive a children which is the text itself that the button would carry, what do you think?
-* You're also using the props as children, they should be inside the component <Button >
+* You're also using the props as children, they should be inside the Button component
