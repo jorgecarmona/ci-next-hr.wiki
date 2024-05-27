@@ -19,8 +19,8 @@ As a developer, I need a navigation component that offers customizable features 
 
 The following are the properties to be exposed:
 
-* title: string;
 * icon: string;
+* title: string;
 * selected: boolean;
 
 ```
