@@ -46,3 +46,6 @@ The following are the properties to be exposed:
   </Button>
 </Card>
 ```
+
+## Comments
+What do you think about using "buttonName" instead of "title"?
