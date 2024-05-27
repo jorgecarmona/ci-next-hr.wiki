@@ -25,24 +25,17 @@ The following are the properties to be exposed:
 
 ```
 <Card>
-  <Button>
-    icon= "TrendingUp"
-    buttonName= "REPORTS"
+  <Button icon= "TrendingUp" buttonName= "REPORTS">
   </Button>
 </Card>
 
 <Card>
-  <Button>
-    icon= "Person2"
-    buttonName= "ACCOUNT"
+  <Button icon= "Person2" buttonName= "ACCOUNT">
   </Button>
 </Card>
 
 <Card>
-  <Button>
-    icon= "Settings"
-    buttonName= "ADMIN"
-    Selected
+  <Button icon= "Settings" buttonName= "ADMIN" Selected>
   </Button>
 </Card>
 ```
@@ -50,4 +43,4 @@ The following are the properties to be exposed:
 ## Comments
 * What do you think about using "buttonName" instead of "title"?
 * Instead of buttonName, or in addition to it, I think it would be good to receive a children which is the text itself that the button would carry, what do you think?
-* You're also using the props as children, they should be inside the Button component
+* You're also using the props as children, they should be inside the component <Button >
