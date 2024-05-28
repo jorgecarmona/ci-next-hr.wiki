@@ -25,6 +25,18 @@ The following are the properties to be exposed:
 * onClick: (value: string) => void;
 
 ```
+<NavItem
+ icon="gear"
+ title="ADMIN"
+ selected
+/>
+
+<Button onClick={}>
+  <Card>
+    ....
+  </Card>
+</Button>
+
 <Card>
   <Button 
     icon= "TrendingUp" 
