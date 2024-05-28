@@ -15,8 +15,8 @@ As a developer, I need to create a filter component. To filter data that will be
 ```
 <ButtonsToolbar 
   icon="business"
-  text="All"
   onClick={handleClick}
   selected
+  text="All"
 />
 ```
