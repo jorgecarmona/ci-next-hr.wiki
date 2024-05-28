@@ -9,7 +9,7 @@ As a developer, I need to create a filter component. To filter data that will be
 * icon: string;
 * onClick: () => void;
 * selected: boolean;
-* text: string;
+* text: string[];
 
 
 ```
@@ -17,6 +17,6 @@ As a developer, I need to create a filter component. To filter data that will be
   icon="business"
   onClick={handleClick}
   selected
-  text="All"
+  text={['recent', 'all', 'leaves']}
 />
 ```
