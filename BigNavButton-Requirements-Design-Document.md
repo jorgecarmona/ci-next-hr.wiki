@@ -10,7 +10,7 @@ As a developer I need a BigNavButton component that allows me to create buttons 
 
 The following are the properties to be exposed:
 
-* iconName: string;
+* icon: string;
 * color: string;
 * title: string;
 * subtitle?: string;
@@ -18,7 +18,7 @@ The following are the properties to be exposed:
 
 ```
 <BigNavButton
-  iconName = 'bag'
+  icon = 'bag'
   color= 'blue'
   title = 'Submit'
   subtitle = 'New Request'
