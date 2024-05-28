@@ -10,7 +10,7 @@ Link is a wrapper for [Mui Link](https://mui.com/material-ui/react-link/)
 
 The following are the properties to be exposed.
 * children: string;
-* linkType: 'primary' | 'secondary' | 'default';
+* linkType: 'primary' | 'secondary';
 * underline: 'none' | 'hover' | 'always';
 
 ```
