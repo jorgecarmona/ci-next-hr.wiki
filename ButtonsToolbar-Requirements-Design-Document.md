@@ -7,13 +7,13 @@ As a developer, I need to create a filter component. To filter data that will be
 ## Requirements
 
 * icon: string;
-* buttonText: string;
+* text: string;
 * data: object[];
 
 
 ```
 <ButtonsToolbar 
-  buttonText="All"
+  text="All"
   data={requests}
   icon="business"
 />
