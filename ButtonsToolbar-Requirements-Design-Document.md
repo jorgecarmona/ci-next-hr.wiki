@@ -8,13 +8,15 @@ As a developer, I need to create a filter component. To filter data that will be
 
 * icon: string;
 * text: string;
-* data: object[];
+* onClick: () => void;
+* selected: boolean;
 
 
 ```
 <ButtonsToolbar 
-  text="All"
-  data={requests}
   icon="business"
+  text="All"
+  onClick={handleClick}
+  selected
 />
 ```
