@@ -27,9 +27,9 @@ The following are the properties to be exposed:
 ```
 <NavItem
  icon="settings"
- title="ADMIN"
- selected
  onClick={handleClick}
+ selected
+ title="ADMIN"
 />
 
 <Button onClick={}>
