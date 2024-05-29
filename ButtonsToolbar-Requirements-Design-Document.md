@@ -6,17 +6,21 @@ As a developer, I need to create a filter component. To filter data that will be
 
 ## Requirements
 
-* icon: string;
+const [selectedFilter, setSelectedFilter] = React.useState('')
+
 * onClick: () => void;
-* selected: boolean;
-* text: string[];
+* selectedItem: {
+* items: [{icon: 'library', text: 'Accommodations', id: ''}]
+
+const myFunction = (item) => {
+  setSelectedFilter(item);
+}
 
 
 ```
 <ButtonsToolbar 
-  icon="business"
-  onClick={handleClick}
-  selected
-  text={['recent', 'all', 'leaves']}
+  onClick={() => myFunction('Accomodations')}
+  items=[]
+  selectedItem={selectedFilter}
 />
 ```
