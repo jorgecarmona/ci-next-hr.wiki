@@ -8,19 +8,16 @@ As a developer, I need to create a filter component. To filter data that will be
 
 const [selectedFilter, setSelectedFilter] = React.useState('')
 
-* onClick: () => void;
-* selectedItem: {
-* items: [{icon: 'library', text: 'Accommodations', id: ''}]
+* onClick: (arg) => void;
+* selectedItem: number | string;
+* items: object[];
 
-const myFunction = (item) => {
-  setSelectedFilter(item);
-}
 
 
 ```
 <ButtonsToolbar 
-  onClick={() => myFunction('Accomodations')}
-  items=[]
-  selectedItem={selectedFilter}
+  onClick={() => handleSelected(selectedButton)}
+  items=[{id: 101, category: 'all'}, {id: 102, category: 'leaves'}]
+  selected={selectedButton}
 />
 ```
