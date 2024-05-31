@@ -10,19 +10,23 @@ As a developer I need a BigNavButton component that allows me to create buttons 
 
 The following are the properties to be exposed:
 
-* icon: string;
-* color: string;
-* title: string;
-* subtitle?: string;
+* bgColor?: string;
+* color?: string;
+* icon: iconType;
 * onClick: (value: string) => void;
+* subtitle?: string;
+* title?: string;
 
 ```
 <BigNavButton
-  icon = 'bag'
-  color= 'blue'
-  title = 'Submit'
-  subtitle = 'New Request'
+  bgColor = 'lightBlue'
+  color = 'blue'
+  name = [icon]
   onClick = {handleClick}
+  subtitle = 'New Request'
+  title = 'Submit'
+
+
 />
 
 ```
