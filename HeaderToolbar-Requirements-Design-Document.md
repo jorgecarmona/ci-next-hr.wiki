@@ -1,5 +1,5 @@
 ## Problem Statement
-As a developer, I need to create a ToolbarButton navigation Component that allows me to display different buttons, each button will receive a different icon and text.
+As a developer, I need to create a HeaderToolbar navigation Component that allows me to display different buttons, each button will receive a different icon and text.
 and being able to show the selected button.
 
 ## Design
@@ -7,7 +7,7 @@ and being able to show the selected button.
 
 ## Requirements
 
-ToolbarButton will be using [Mui Stack](https://mui.com/material-ui/react-stack/)
+HeaderToolbar will be using [Mui Stack](https://mui.com/material-ui/react-stack/)
 
 The following are the properties to be exposed:
 * items: object[];
@@ -15,7 +15,7 @@ The following are the properties to be exposed:
 * selectedItem: string
 
 ```
-<ToolbarButton 
+<HeaderToolbar 
   items={buttons}
   onClick={handleClick}
   selectedItem="button-1"
