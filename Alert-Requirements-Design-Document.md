@@ -31,3 +31,10 @@ The following are the properties to be exposed:
 ```
 
 ## Comments
+Ing. variant could be optional'
+you could take care of `<AlertTitle>` base on the severity.
+
+example...
+`
+<Alert variant="filled" severity="warning" onClose={handleClose} text="This is a warning Alert."/>
+`
