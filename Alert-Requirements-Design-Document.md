@@ -11,8 +11,7 @@ The following are the properties to be exposed:
 
 * severity: string
 * variant: string 
-* onClose: {}
-* action: {}
+* onClose: {() => () }
 * icon: string
 
 ```
