@@ -13,7 +13,7 @@ The following are the properties to be exposed:
 * variant: string 
 * onClose: {}
 * action: {}
-* icon: stirng
+* icon: string
 
 ```
       <Alert severity="success">
