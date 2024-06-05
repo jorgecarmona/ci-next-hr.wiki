@@ -27,4 +27,4 @@ The following are the properties to be exposed:
 Ing no sería bueno en los iconos establecerlo con IconType? De esta forma se podría llamar los íconos disponibles.
 Para el texto también se podría hacer tipo string. Lo que veo es que quieres diseñar cada botón y luego llamarlo, es correcto?
 
-Si Ing. eso lo vamos a definir en el background o dentro del componente. el array que viene con el data que se necesita tiene que estar definido de esa forma. ejemplo- `items = [{icon: IconType, text: string}]`
+Si Ing. eso lo vamos a definir en el background o dentro del componente. el array que viene con los datos que se necesita tiene que estar definido de esa forma. ejemplo- `items = [{icon: IconType, text: string}]`
