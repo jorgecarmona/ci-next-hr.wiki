@@ -34,3 +34,7 @@ example...
 `
 <Alert variant="filled" severity="warning" onClose={handleClose} text="This is a warning Alert."/>
 `
+
+--JC
+- `variant` no es necesario porque no vamos a hacer mas que una variante.
+- tomando de los comentarios anteriores, si te pasan funcion en onClose, permitir que usuario cierre el Alert, si no lo pasan, se desaparece despues de x numero de segundos
