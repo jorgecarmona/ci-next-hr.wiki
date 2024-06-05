@@ -18,6 +18,8 @@ type: 'profile'
 <UserToolBar icon=IconType onClick={handleClick} type="profile">
   MR
 <UserToolBar/>
+
+<UserToolbar />
 ```
 
 ## Comments
