@@ -9,8 +9,8 @@ As a developer, I need an Alert component that allows me to display alert messag
 
 The following are the properties to be exposed:
 
-* severity?: string
-* variant: string 
+* severity: string
+* variant?: string 
 * onClose: {() => () }
 * icon: string
 
