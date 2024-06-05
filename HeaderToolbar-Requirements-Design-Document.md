@@ -24,5 +24,6 @@ The following are the properties to be exposed:
 
 ## Comments
 ```
-
+Ing no sería bueno en los iconos establecerlo con IconType? De esta forma se podría llamar los íconos disponibles.
+Para el texto también se podría hacer tipo string. Lo que veo es que quieres diseñar cada botón y luego llamarlo, es correcto?
 ```
