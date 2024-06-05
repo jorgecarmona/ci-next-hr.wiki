@@ -28,7 +28,7 @@ The following are the properties to be exposed:
 Ing. variant could be optional'
 you could take care of `<AlertTitle>` base on the severity.
 
-tambien pienso que talves podrias omitir onClose  y mejor usar un timeout para que desaparesca despues de unos segundos  
+**tambien pienso que talves podrias omitir onClose  y mejor usar un timeout para que desaparesca despues de unos segundos  
 
 example...
 `
