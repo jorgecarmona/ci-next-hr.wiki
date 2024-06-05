@@ -8,5 +8,11 @@ Include representative icons that function as interactive buttons for navigation
 
 
 
+```
+<UserToolBar
+  selected
+  icon= 'add'
+/>
+```
 
 ## Comments
