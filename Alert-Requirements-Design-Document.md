@@ -12,27 +12,23 @@ The following are the properties to be exposed:
 * severity: string
 * variant?: string 
 * onClose: {() => () }
-* icon: string
+* text: string
 
 ```
-      <Alert severity="success">
-        <AlertTitle>Success</AlertTitle>
-      </Alert>
-      <Alert severity="info">
-        <AlertTitle>Info</AlertTitle>
-      </Alert>
-      <Alert severity="warning">
-        <AlertTitle>Warning</AlertTitle>
-      </Alert>
-      <Alert severity="error">
-        <AlertTitle>Error</AlertTitle>
-      </Alert>
+<Alert 
+  onClose={handleClose}
+  severity="warning" 
+  text="This is a warning Alert."
+  variant="filled" 
 />
+      
 ```
 
 ## Comments
 Ing. variant could be optional'
 you could take care of `<AlertTitle>` base on the severity.
+
+tambien pienso que talves podrias omitir onClose  y mejor usar un timeout para que desaparesca despues de unos segundos  
 
 example...
 `
