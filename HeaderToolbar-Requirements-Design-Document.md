@@ -28,3 +28,5 @@ Ing no sería bueno en los iconos establecerlo con IconType? De esta forma se po
 Para el texto también se podría hacer tipo string. Lo que veo es que quieres diseñar cada botón y luego llamarlo, es correcto?
 
 Si Ing. eso lo vamos a definir en el background o dentro del componente. el array que viene con los datos que se necesita tiene que estar definido de esa forma. ejemplo- `items = [{icon: IconType, text: string}]`
+
+Super! Entonces estaría bien!
