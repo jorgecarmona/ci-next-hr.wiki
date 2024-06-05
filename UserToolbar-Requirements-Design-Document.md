@@ -6,13 +6,18 @@ Include representative icons that function as interactive buttons for navigation
 
 ## Requirements
 
+icon: IconType
 
+onClickCallback: (value: string) => void
+
+children: React.ReactNode
+
+type: 'profile'
 
 ```
-<UserToolBar
-  selected
-  icon= 'add'
-/>
+<UserToolBar icon=IconType onClick={handleClick} type="profile">
+  MR
+<UserToolBar/>
 ```
 
 ## Comments
